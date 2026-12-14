@@ -1,0 +1,2 @@
+Client --> Nginx (8080) --> API (8000) --> PostgreSQL (5432)
+Trust boundaries: Internet | DMZ | Internal
